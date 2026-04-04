@@ -164,21 +164,24 @@ cd CAREM-Maternal-Risk-Engine
 
 2. Install dependencies
 pip install -r requirements.txt
+
 3. Set up MySQL
 CREATE DATABASE carem_db;
 USE carem_db;
+
 4. Configure environment
-
 Create a .env file:
+  DB_HOST=localhost
+  DB_USER=root
+  DB_PASSWORD=your_password
+  DB_NAME=carem_db
 
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_password
-DB_NAME=carem_db
 5. Train model (if needed)
 python model/train_model.py
+
 6. Run application
 streamlit run app/main.py
+
 📈 Future Improvements
 REST API integration (FastAPI)
 Mobile application (Flutter / React Native)
@@ -186,7 +189,7 @@ Alert system for risk escalation
 Temporal models (LSTM-based prediction)
 Integration with hospital EHR systems
 Feature importance and explainability
-⚠️ Disclaimer
 
+⚠️ Disclaimer
 This project is a prototype decision-support system developed for academic purposes.
 It is not intended to replace professional medical advice, diagnosis, or treatment.
