@@ -197,13 +197,17 @@ streamlit run app/main.py
 ```
 
 📈 Future Improvements
+```
 REST API integration (FastAPI)
 Mobile application (Flutter / React Native)
 Alert system for risk escalation
 Temporal models (LSTM-based prediction)
 Integration with hospital EHR systems
 Feature importance and explainability
+```
 
 ⚠️ Disclaimer
+```
 This project is a prototype decision-support system developed for academic purposes.
 It is not intended to replace professional medical advice, diagnosis, or treatment.
+```
