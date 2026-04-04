@@ -40,51 +40,52 @@ CAREM addresses this gap by combining:
 
 ---
 
-## 🏗️ Project Structure
+## 📁 Project Structure
 
+```bash
 CAREM-Maternal-Risk-Engine/
 │
 ├── app/
-│ ├── main.py
-│ ├── pages/
-│ │ ├── input_form.py
-│ │ ├── risk_dashboard.py
-│ │ └── patient_history.py
-│ └── utils.py
+│   ├── main.py
+│   ├── pages/
+│   │   ├── input_form.py
+│   │   ├── risk_dashboard.py
+│   │   └── patient_history.py
+│   └── utils.py
 │
 ├── backend/
-│ └── services/
-│ ├── continuity_analyzer.py
-│ ├── data_validator.py
-│ ├── recommendation.py
-│ └── risk_calculator.py
+│   └── services/
+│       ├── continuity_analyzer.py
+│       ├── data_validator.py
+│       ├── recommendation.py
+│       └── risk_calculator.py
 │
 ├── model/
-│ ├── train_model.py
-│ ├── predict.py
-│ ├── features.py
-│ └── models/
-│ ├── risk_model.pkl
-│ ├── scaler.pkl
-│ └── encoder.pkl
+│   ├── train_model.py
+│   ├── predict.py
+│   ├── features.py
+│   └── models/
+│       ├── risk_model.pkl
+│       ├── scaler.pkl
+│       └── encoder.pkl
 │
 ├── data/
-│ └── raw/
-│ └── maternal_data.csv
+│   └── raw/
+│       └── maternal_data.csv
 │
 ├── database/
-│ ├── db_connection.py
-│ ├── schema.sql
-│ └── queries.py
+│   ├── db_connection.py
+│   ├── schema.sql
+│   └── queries.py
 │
 ├── images/
-│ └── app_ui.png
+│   └── app_ui.png
 │
 ├── .env.example
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-
+```
 ---
 
 ## 📊 Dataset
