@@ -160,27 +160,41 @@ This allows:
 ```bash
 git clone https://github.com/atharvnautiyal/CAREM
 cd CAREM-Maternal-Risk-Engine
-
+```
 
 2. Install dependencies
+   
+```bash
 pip install -r requirements.txt
+```
 
 3. Set up MySQL
+   
+```bash
 CREATE DATABASE carem_db;
 USE carem_db;
+```
 
 4. Configure environment
 Create a .env file:
-  DB_HOST=localhost
-  DB_USER=root
-  DB_PASSWORD=your_password
-  DB_NAME=carem_db
+```bash
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=carem_db
+```
 
 5. Train model (if needed)
+   
+```bash
 python model/train_model.py
+```
 
 6. Run application
+   
+```bash
 streamlit run app/main.py
+```
 
 📈 Future Improvements
 REST API integration (FastAPI)
