@@ -158,7 +158,7 @@ This allows:
 ### 1. Clone repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/atharvnautiyal/CAREM
 cd CAREM-Maternal-Risk-Engine
 
 
