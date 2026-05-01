@@ -6,20 +6,20 @@ Unlike traditional systems that rely only on single-visit data, CAREM incorporat
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-- 🔍 Predicts maternal risk level: Low Risk, Mid Risk, High Risk
-- 📊 Displays prediction confidence and class probabilities
-- 🧠 Generates clinical recommendations based on risk and trends
-- 🔄 Continuity-aware analysis using previous patient records
-- 🗃️ Stores patient data in MySQL for longitudinal tracking
-- 📈 Visualizes patient trends (BP, blood sugar, heart rate, risk)
-- 📂 Patient history filtering and CSV export
-- 🖥️ Interactive web interface using Streamlit
+- Predicts maternal risk level: Low Risk, Mid Risk, High Risk
+- Displays prediction confidence and class probabilities
+- Generates clinical recommendations based on risk and trends
+- Continuity-aware analysis using previous patient records
+- Stores patient data in MySQL for longitudinal tracking
+- Visualizes patient trends (BP, blood sugar, heart rate, risk)
+- Patient history filtering and CSV export
+- Interactive web interface using Streamlit
 
 ---
 
-## 🧠 Problem Statement
+## Problem Statement
 
 Maternal health risk is often evaluated using a single snapshot of patient vitals. However, medical conditions evolve over time, and isolated measurements may fail to capture early deterioration.
 
@@ -30,7 +30,7 @@ CAREM addresses this gap by combining:
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - **Frontend:** Streamlit  
 - **Backend:** Python  
@@ -40,7 +40,7 @@ CAREM addresses this gap by combining:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```bash
 CAREM-Maternal-Risk-Engine/
@@ -88,7 +88,7 @@ CAREM-Maternal-Risk-Engine/
 ```
 ---
 
-## 📊 Dataset
+## Dataset
 
 The model is trained on maternal health data with the following features:
 
@@ -104,7 +104,7 @@ Target variable:
 
 ---
 
-## 🔄 How It Works
+## How It Works
 
 1. User enters patient details through the UI  
 2. Input is validated for acceptable medical ranges  
@@ -117,7 +117,7 @@ Target variable:
 
 ---
 
-## 🔁 Continuity-Aware Analysis (Core Feature)
+## Continuity-Aware Analysis (Core Feature)
 
 CAREM introduces a continuity layer that:
 
@@ -135,7 +135,7 @@ This enables early detection of gradual deterioration, which may not be visible 
 
 ---
 
-## 🗃️ Database
+## Database
 
 Patient records are stored in a MySQL table:
 
@@ -153,7 +153,7 @@ This allows:
 
 ---
 
-## 🖥️ Running the Project
+## Running the Project
 
 ### 1. Clone repository
 
@@ -196,7 +196,7 @@ python model/train_model.py
 streamlit run app/main.py
 ```
 
-📈 Future Improvements
+Future Improvements
 ```
 REST API integration (FastAPI)
 Mobile application (Flutter / React Native)
@@ -206,7 +206,7 @@ Integration with hospital EHR systems
 Feature importance and explainability
 ```
 
-⚠️ Disclaimer
+Disclaimer
 ```
 This project is a prototype decision-support system developed for academic purposes.
 It is not intended to replace professional medical advice, diagnosis, or treatment.
